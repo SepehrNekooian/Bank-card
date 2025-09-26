@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>CardBank</title>
+</head>
+<body>
+
+    <main>
+        <section>
+            <div class="container">
+                <div class="card-box card-one">
+                    <div>
+                        <img src="img/Sim.png" alt="">
+                        <img src="img/Bank_Mega_2013.svg.png" alt="">
+                    </div>
+                    <div>
+                        <input type="text" readonly maxlength="4">
+                        <input type="text" readonly maxlength="4">
+                        <input type="text" readonly maxlength="4">
+                        <input type="text" readonly maxlength="4">
+                    </div>
+                    <div>
+                        <div>
+                            <span>Card Holder</span>
+                            <strong id="NameFamily">Full Name</strong>
+                        </div>
+                        <div>
+                            <span>Expires</span>
+                            <div>
+                                <span id="monthDate">00</span> / <span id="yearDate">00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-box card-two">
+                    <div></div>
+                    <div>
+                         <span>cvv</span>
+                        <p id="cvvDate"></p> 
+                    </div>
+                    <div>
+                      <img src="img/Bank_Mega_2013.svg.png" alt="">
+                    </div>
+                </div>
+            </div>
+
+
+
+            <form action="">
+                <div class="Card-number">
+                    <input class="otherInp" type="text" placeholder="Card Number...." maxlength="16" oninput="this.value = this.value.replace(/[^0-9]/g, '')">
+                </div>
+                <div class="Card-holder">
+                    <input class="otherInp" type="text" placeholder="Card Holder....">
+                </div>
+                <div class="expiration-date">
+                    <div>
+                        <select name="" id="month" class="otherInp" >
+                            <option value="month" disabled selected>MM</option>
+                            <option value="01">01</option>
+                            <option value="02">02</option>
+                            <option value="03">03</option>
+                            <option value="04">04</option>
+                            <option value="05">05</option>
+                            <option value="06">06</option>
+                            <option value="07">07</option>
+                            <option value="08">08</option>
+                            <option value="09">09</option>
+                            <option value="10">10</option>
+                            <option value="11">11</option>
+                            <option value="12">12</option>
+                        </select>
+                        <select name="" id="years" class="otherInp">
+                            <option value="" disabled selected>YY</option>
+                            <option value="21">2021</option>
+                            <option value="22">2022</option>
+                            <option value="23">2023</option>
+                            <option value="24">2024</option>
+                            <option value="25">2025</option>
+                            <option value="26">2026</option>
+                            <option value="27">2027</option>
+                            <option value="28">2028</option>
+                            <option value="29">2029</option>
+                            <option value="30">2030</option>
+                        </select>
+                        <input type="text" id="cvv" maxlength="4" oninput="this.value = this.value.replace(/[^0-9]/g, '')">
+                    </div>
+                </div>
+                <button>Pay</button>
+            </form>
+        </section>
+    </main>
+    
+</body>
+
+<script src="main.js"></script>
+
+</html>

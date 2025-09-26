@@ -1,0 +1,262 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+main{
+    width: 100%;
+    height: 180vh;
+    background:black;
+    display: flex;
+    justify-content: center;
+
+    >section {
+        width: 620px;
+        height: 540px;
+        display: flex;
+        position: relative;
+        background-color:white;
+        border-radius: 15px;
+        margin-top: 250px;
+        padding: 30px;
+        
+
+        >form {
+            width: 100%;
+            top: 125px;
+            position: relative;
+
+            .Card-number,
+            .Card-holder {
+                width: 100%;
+                display: flex;
+                flex-direction: column;
+                margin-block: 40px;
+                flex-wrap: wrap;
+                
+
+                >label {
+                    font-size: 18px;
+                    padding-bottom: 4px;
+                }
+
+                >input {
+                    width: 100%;
+                    height: 40px;
+                    border-radius: 5px;
+                    padding: 2%;
+                    outline: none;
+                    border: .5px solid black;
+                    transition: .4s;
+                }
+            }
+
+            .expiration-date {
+                width: 100%;
+                margin-block: 40px;
+                display: flex;
+                flex-direction: column;
+                flex-wrap: wrap;
+                
+
+                >label {
+                    font-size: 18px;
+                    margin-bottom: 5px;
+                }
+
+                >div {
+                    display: flex;
+                    justify-content: space-between;
+
+                    >label {
+                        font-size: 18px;
+                        padding-bottom: 4px;
+                    }
+
+                    >input,
+                    select {
+                        width: 30%;
+                        height: 40px;
+                        border-radius: 5px;
+                        border: .5px solid black;
+                        background-color: blue;
+                        padding: 2%;
+                        color: #fff;
+                        outline: none;
+                    }
+
+                }
+            }
+
+            >button {
+                width: 100%;
+                height: 40px;
+                background:blue;
+                color: #fff;
+                font-size: 20px;
+                font-weight: 500;
+                border-radius: 10px;
+                cursor: pointer;
+                border: none;
+                
+            }
+        }
+
+        .card-box {
+            width: 480px;
+            height: 280px;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            flex-direction: column;
+            position: absolute;
+            z-index: 1111;
+            border-radius: 20px;
+            backface-visibility: hidden;
+            background-image: url(img/Background.jpg);
+            object-fit: cover;
+            background-position: center;
+            background-size: cover;
+            transition: 2s;
+            
+
+            >div {
+                width: 80%;
+                height: 25%;
+                display: flex;
+
+                &:nth-of-type(1) {
+                    justify-content: space-between;
+                    align-items: center;
+                    width: 80%;
+
+                    >img {
+                        width: 110px;
+                        height: 60px;
+
+                        &:nth-of-type(1) {
+                            width: 80px;
+                        }
+                    }
+                }
+
+                &:nth-of-type(2) {
+                    justify-content: space-around;
+
+                    >input {
+                        width: 23%;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        text-align: center;
+                        border-radius: 15px;
+                        height: 80%;
+                        background-color: rgba(2, 72, 249, 0.509);
+                        color: white;
+                        font-size: 25px;
+                        border: none;
+                        
+                    }
+                }
+
+                &:nth-of-type(3) {
+                    justify-content: space-between;
+
+                    >div {
+                        &:first-of-type {
+                            width: 80%;
+                            display: flex;
+                            justify-content: space-evenly;
+                            flex-direction: column;
+                            color: white;
+                        }
+
+                        &:last-of-type {
+                            width: 20%;
+                            display: flex;
+                            justify-content: space-evenly;
+                            flex-direction: column;
+                            color: white;
+                        }
+                    }
+                }
+            }
+
+
+        }
+
+        .card-two {
+            transform: rotateY(180deg);
+            z-index: 1;
+
+            >div {
+                &:nth-of-type(1) {
+                    width: 100% !important;
+                    height: 50px;
+                    position: relative;
+                    font-size: 20px;
+                    top: 10px;
+                    background-color: #000000;
+                    color: white;
+                    
+                    
+                    
+                }
+
+                &:nth-of-type(2) {
+                    width: 80%;
+                    display: flex;
+                    align-items: center;
+                    flex-direction: column;
+                    
+
+                    >span {
+                        align-self: flex-end;
+                    }
+
+                    >p {
+                        width: 100%;
+                        height: 80px;
+                        text-align: center;
+                        background-color: white;
+                        border-radius: 5px;
+                        color: black;
+                        
+                        padding: 5px;
+                    }
+
+                    color: white;
+                    font-size: 20px;
+                }
+
+                &:nth-of-type(3) {
+                    width: 150%;
+                    scale: .6;
+                    opacity: .6;
+                }
+            }
+        }
+    }
+}
+
+.container {
+    position: absolute;
+    perspective: 1000px;
+    top: -145px;
+    left: 70px;
+    
+}
+
+.card-one {
+    transform: rotateY(0deg);
+}
+
+.container.flipped .card-two {
+    transform: rotateY(360deg);
+}
+
+.container.flipped .card-one {
+    transform: rotateY(180deg);
+}
+
